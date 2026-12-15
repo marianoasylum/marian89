@@ -476,8 +476,8 @@ button {
    ========================================================================== */
 .hero-section {
   position: relative;
-  min-height: 85vh;
-  padding: 8rem 0 5rem 0;
+  min-height: auto;
+  padding: 6.5rem 0 3rem 0;
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -763,14 +763,14 @@ button {
    SECCIONES GENERALES
    ========================================================================== */
 .section {
-  padding: 7rem 0;
+  padding: 3.5rem 0;
   position: relative;
 }
 
 .section-header {
   text-align: center;
   max-width: 680px;
-  margin: 0 auto 4rem auto;
+  margin: 0 auto 2.5rem auto;
 }
 
 .section-pill {
@@ -819,7 +819,7 @@ button {
 .photoshop-showcase {
   display: flex;
   flex-direction: column;
-  gap: 4.5rem;
+  gap: 3rem;
 }
 
 /* Tarjeta destacada de Photoshop 3 */
@@ -1567,7 +1567,7 @@ button {
    ========================================================================== */
 .contact-section {
   position: relative;
-  padding: 7rem 0 9rem 0;
+  padding: 3.5rem 0 4.5rem 0;
 }
 
 .contact-layout {
@@ -1803,7 +1803,7 @@ button {
 .site-footer {
   background: #050406;
   border-top: 1px solid var(--border-subtle);
-  padding: 3.5rem 0 2.5rem 0;
+  padding: 2.5rem 0 2rem 0;
   position: relative;
 }
 
@@ -1813,7 +1813,7 @@ button {
   align-items: center;
   flex-wrap: wrap;
   gap: 2rem;
-  padding-bottom: 2.5rem;
+  padding-bottom: 1.8rem;
   border-bottom: 1px solid var(--border-subtle);
 }
 
@@ -2032,6 +2032,22 @@ button {
 }
 
 @media (max-width: 768px) {
+  .hero-section {
+    padding: 5.5rem 0 2.5rem 0;
+  }
+
+  .section {
+    padding: 2.5rem 0;
+  }
+
+  .section-header {
+    margin-bottom: 2rem;
+  }
+
+  .contact-section {
+    padding: 2.5rem 0 3.5rem 0;
+  }
+
   .hero-title {
     font-size: 2.8rem;
   }
